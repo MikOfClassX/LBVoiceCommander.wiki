@@ -24,6 +24,7 @@ The TCP/IP extension has 2 events:
 * **DataReceived**: here we receive the response from LiveBoard
  
 		When receiving:
+
 			"Welcome to LiveBoard remote control\n" (means we have successfully connected):
 				> log "Connected" message to the console
 				> update GUI
