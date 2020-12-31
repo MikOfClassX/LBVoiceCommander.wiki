@@ -13,7 +13,7 @@ _The aim of the app is to let users control the ClassX LiveBoard® contents with
 
 ### **SOURCE BLOCKS**
 
-### **Remote connection with LiveBoard using the TCP/IP Extension (https://community.appinventor.mit.edu/t/tcp-ip-extension/7142)**
+### **Remote connection with LiveBoard using the [TCP/IP Extension](https://community.appinventor.mit.edu/t/tcp-ip-extension/7142)**
 
 We use the "Connect" button as toggle-button: 
 * 0: connect to LiveBoard setting the IP address and port specified by the user calling **connect** procedure.
