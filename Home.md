@@ -20,7 +20,8 @@ We use the "Connect" button as toggle-button:
 * 1: disconnect from LiveBoard calling **disconnect** procedure.
 
 The TCP/IP extension has 2 events: 	
-**DataReceived**: here we receive the response from LiveBoard
+
+* **DataReceived**: here we receive the response from LiveBoard
  
 		When receiving:
 			"Welcome to LiveBoard remote control\n" (means we have successfully connected):
@@ -36,7 +37,7 @@ The TCP/IP extension has 2 events:
 				> request to LB the error message related to the error code 
 				> log the error message to the console. i.e. Error 3001: content not found
 
-**RemoteConnectionClosed**: called when LiveBoard closed the connection
+* **RemoteConnectionClosed**: called when LiveBoard closed the connection
 
 		> update GUI 
 
